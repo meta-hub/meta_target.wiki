@@ -19,7 +19,7 @@ exports["meta_target"]:addPoint('my_shop_target', 'Shop', 'fas fa-home', vector3
 end)
 ```
 
-** Model **
+**Model**
 ```lua
 local function onSelect(targetData,itemData)
   print(targetData.name, targetData.label) --> my_sultan_target Sultan
