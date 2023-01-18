@@ -7,7 +7,7 @@ local function onSelect(targetData,itemData)
   print(itemData.name, itemData.label) --> open_shop Open Shot
 end
 
-exports["meta_target"]:addPoint('my_shop_target', 'Shop', 'fas fa-home', vector3(123.4,456.7,789.0), 10.0, {
+exports["meta_target"]:addPoint('my_shop_target', 'Shop', 'fas fa-home', vector3(123.4,456.7,789.0), 10.0, onSelect, {
   {
     name = 'open_shop',
     label = 'Open Shop'
@@ -26,7 +26,7 @@ local function onSelect(targetData,itemData)
   print(itemData.name, itemData.label) --> open_door Open Door
 end
 
-exports["meta_target"]:addModel('my_sultan_target', 'Sultan', 'fas fa-home', GetHashKey('sultan'), 10.0, {
+exports["meta_target"]:addModel('my_sultan_target', 'Sultan', 'fas fa-home', GetHashKey('sultan'), 10.0, onSelect, {
   {
     name = 'open_door',
     label = 'Open Door'
