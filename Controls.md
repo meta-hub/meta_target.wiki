@@ -1,0 +1,1 @@
+The keybind to view the UI does not use a `RegisterKeyMapping` and is using `IsControl` natives, if you wish to change the keybind, default is `TAB`, you can go to [Line 463](https://github.com/meta-hub/meta_target/blob/main/client/main.lua#L463)
